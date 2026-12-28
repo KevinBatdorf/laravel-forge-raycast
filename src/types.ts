@@ -67,6 +67,7 @@ export interface ISite {
   deployment_retention?: number | null;
   wildcards?: boolean;
   app_type?: string;
+  type?: string | null;
   uses_envoyer?: boolean;
   deployment_url?: string;
   healthcheck_url?: string | null;

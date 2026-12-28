@@ -27,6 +27,7 @@ export default async function tool({ siteId }: Input) {
     status: found.status,
     phpVersion: found.php_version,
     appType: found.app_type,
+    type: found.type,
     user: found.user,
     isolated: found.isolated,
     https: found.https,

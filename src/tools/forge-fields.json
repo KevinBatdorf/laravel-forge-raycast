@@ -26,6 +26,7 @@
       "deployment_script": "The commands Forge runs on each deploy.",
       "wildcards": "Whether a wildcard subdomain points at the site.",
       "app_type": "The kind of app, like laravel or Custom.",
+      "type": "The site's type as Forge records it, separate from app_type. May be empty.",
       "uses_envoyer": "Whether Envoyer handles deploys instead of Forge.",
       "deployment_url": "A URL that triggers a deploy with no sign-in.",
       "healthcheck_url": "The URL Forge pings to check the site is healthy.",

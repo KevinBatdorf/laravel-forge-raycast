@@ -37,6 +37,7 @@ export const siteRowExtras = (site: ISite) => ({
   aliases: site.aliases,
   phpVersion: site.php_version,
   appType: site.app_type,
+  type: site.type,
   user: site.user,
   isolated: site.isolated,
   https: site.https,
